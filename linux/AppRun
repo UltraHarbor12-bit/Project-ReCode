@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+# Project Re:Code — Portable & AppImage Entrypoint (Linux / Steam Deck)
+set -euo pipefail
+
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+# Support both portable bundle (`./runtime/zakuro`) and AppImage (`$APPDIR/usr/bin/runtime/zakuro`)
+if [[ -x "$HERE/usr/bin/runtime/zakuro" ]]; then
+    ROOT="$HERE/usr/bin"
+else
+    ROOT="$HERE"
+fi
+
+# Prefer local portable data/ folder if writable, otherwise XDG_DATA_HOME
+if [[ -w "$ROOT" ]]; then
+    DATA_DIR="$ROOT/data"
+else
+    DATA_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/project-recode"
+fi
+mkdir -p "$DATA_DIR"
+
+# Steam Deck / Wayland-X11 friendly Vulkan defaults
+export WINIT_UNIX_BACKEND="${WINIT_UNIX_BACKEND:-}"
+
+cd "$ROOT"
+
+# If user passed a ROM or explicit CLI flags, forward straight to zakuro (or ProjectReCode)
+if [[ $# -gt 0 ]]; then
+    exec "$ROOT/runtime/zakuro" --data "$DATA_DIR" "$@"
+fi
+
+# Default: open the native Cross-Platform Digivice Launcher
+exec "$ROOT/runtime/zakuro" --launcher --data "$DATA_DIR"

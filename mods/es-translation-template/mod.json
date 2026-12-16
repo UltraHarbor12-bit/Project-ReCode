@@ -1,0 +1,12 @@
+{
+  "format": "project-recode-mod-v1",
+  "id": "es-translation-template",
+  "name": "Traduccion Espanol (Plantilla Project Re:Code)",
+  "version": "0.1.0-template",
+  "author": "Project Re:Code",
+  "type": "translation",
+  "language": "es",
+  "compatible_roms": ["jp", "en"],
+  "priority": 100,
+  "description": "Plantilla oficial del formato de mods de Project Re:Code para la traduccion al espanol (coloca aqui arcv/, romfs/library/font.img y/o exefs/code.ips)."
+}

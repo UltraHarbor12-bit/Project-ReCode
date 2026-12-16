@@ -1,0 +1,738 @@
+{
+ "format": "recode-discord-zones-v1",
+ "zones": {
+  "are00": {
+   "id": 3033,
+   "en": "Colosseum (10F - Battle Area)",
+   "jp": "コロシアム（10Fバトルエリア）",
+   "es": "Coliseo (P10 - Zona de Batalla)"
+  },
+  "are01": {
+   "id": 3022,
+   "en": "Colosseum Plaza",
+   "jp": "コロシアム前広場",
+   "es": "Plaza del Coliseo"
+  },
+  "are02": {
+   "id": 3023,
+   "en": "Colosseum (1F - Lobby)",
+   "jp": "コロシアム(1Fロビー)",
+   "es": "Coliseo (P1 - Vestíbulo)"
+  },
+  "are03": {
+   "id": 3024,
+   "en": "Colosseum (Battle Area)",
+   "jp": "コロシアム（バトルエリア）",
+   "es": "Coliseo (Zona de Batalla)"
+  },
+  "are04": {
+   "id": 3032,
+   "en": "Colosseum (10F - Lobby)",
+   "jp": "コロシアム(10Fロビー)",
+   "es": "Coliseo (P10 - Vestíbulo)"
+  },
+  "are05": {
+   "id": 3033,
+   "en": "Colosseum (10F - Battle Area)",
+   "jp": "コロシアム（10Fバトルエリア）",
+   "es": "Coliseo (P10 - Zona de Batalla)"
+  },
+  "are06": {
+   "id": 3034,
+   "en": "Colosseum (Path)",
+   "jp": "コロシアム（通路）",
+   "es": "Coliseo (Camino)"
+  },
+  "are07": {
+   "id": 3035,
+   "en": "Colosseum (Control Room)",
+   "jp": "コロシアム（管制室）",
+   "es": "Coliseo (Sala de Control)"
+  },
+  "are08": {
+   "id": 3036,
+   "en": "Dimension Breach",
+   "jp": "次元の狭間",
+   "es": "Brecha Dimensional"
+  },
+  "are10": {
+   "id": 3044,
+   "en": "Colosseum (Basement)",
+   "jp": "コロシアム（地下）",
+   "es": "Coliseo (Sótano)"
+  },
+  "are11": {
+   "id": 3187,
+   "en": "Digitower (Top)",
+   "jp": "デジタワー(頂上)",
+   "es": "Digitorre (Cima)"
+  },
+  "are12": {
+   "id": 3193,
+   "en": "Heavenly Hall",
+   "jp": "天の間",
+   "es": "Salón Celestial"
+  },
+  "are13": {
+   "id": 3194,
+   "en": "Sky Arena",
+   "jp": "天空闘技場",
+   "es": "Arena Celestial"
+  },
+  "are21": {
+   "id": 3037,
+   "en": "Colosseum (20F - Lobby)",
+   "jp": "コロシアム(20Fロビー)",
+   "es": "Coliseo (P20 - Vestíbulo)"
+  },
+  "are22": {
+   "id": 3038,
+   "en": "Colosseum (20F - Battle Area)",
+   "jp": "コロシアム（20Fバトルエリア）",
+   "es": "Coliseo (P20 - Zona de Batalla)"
+  },
+  "are31": {
+   "id": 3039,
+   "en": "Colosseum (30F - Lobby)",
+   "jp": "コロシアム(30Fロビー)",
+   "es": "Coliseo (P30 - Vestíbulo)"
+  },
+  "are32": {
+   "id": 3040,
+   "en": "Colosseum (30F - Battle Area)",
+   "jp": "コロシアム（30Fバトルエリア）",
+   "es": "Coliseo (P30 - Zona de Batalla)"
+  },
+  "are41": {
+   "id": 3041,
+   "en": "Colosseum (40F - Lobby)",
+   "jp": "コロシアム(40Fロビー)",
+   "es": "Coliseo (P40 - Vestíbulo)"
+  },
+  "are42": {
+   "id": 3042,
+   "en": "Colosseum (40F - Battle Area)",
+   "jp": "コロシアム（40Fバトルエリア）",
+   "es": "Coliseo (P40 - Zona de Batalla)"
+  },
+  "are48": {
+   "id": 3195,
+   "en": "Digitower (Solitary Cell)",
+   "jp": "デジタワー(独房)",
+   "es": "Digitorre (Celda Solitaria)"
+  },
+  "are49": {
+   "id": 3180,
+   "en": "Digitower",
+   "jp": "デジタワー",
+   "es": "Digitorre"
+  },
+  "are50": {
+   "id": 3181,
+   "en": "Digitower (50F)",
+   "jp": "デジタワー(50F)",
+   "es": "Digitorre (P50)"
+  },
+  "are60": {
+   "id": 3182,
+   "en": "Digitower (60F)",
+   "jp": "デジタワー(60F)",
+   "es": "Digitorre (P60)"
+  },
+  "are69": {
+   "id": 3183,
+   "en": "Digitower",
+   "jp": "デジタワー",
+   "es": "Digitorre"
+  },
+  "are70": {
+   "id": 3184,
+   "en": "Digitower (70F)",
+   "jp": "デジタワー(70F)",
+   "es": "Digitorre (P70)"
+  },
+  "are80": {
+   "id": 3185,
+   "en": "Digitower (80F)",
+   "jp": "デジタワー(80F)",
+   "es": "Digitorre (P80)"
+  },
+  "are90": {
+   "id": 3186,
+   "en": "Digitower (90F)",
+   "jp": "デジタワー(90F)",
+   "es": "Digitorre (P90)"
+  },
+  "can01": {
+   "id": 3112,
+   "en": "Night Canyon (Swamp)",
+   "jp": "ナイトキャニオン（沼）",
+   "es": "Cañón Nocturno (Pantano)"
+  },
+  "can02": {
+   "id": 3113,
+   "en": "Night Canyon (South)",
+   "jp": "ナイトキャニオン（南）",
+   "es": "Cañón Nocturno (Sur)"
+  },
+  "can03": {
+   "id": 3114,
+   "en": "Night Canyon (Hillside)",
+   "jp": "ナイトキャニオン（中腹）",
+   "es": "Cañón Nocturno (Ladera)"
+  },
+  "can04": {
+   "id": 3115,
+   "en": "Night Canyon (Snowy Mountains)",
+   "jp": "ナイトキャニオン（雪山）",
+   "es": "Cañón Nocturno (Mts. Nevados)"
+  },
+  "can05": {
+   "id": 3116,
+   "en": "Night Canyon (Dumping Ground)",
+   "jp": "ナイトキャニオン（ゴミ捨て場）",
+   "es": "Cañón Nocturno (Vertedero)"
+  },
+  "can06": {
+   "id": 3117,
+   "en": "Night Canyon",
+   "jp": "ナイトキャニオン",
+   "es": "Cañón Nocturno"
+  },
+  "can07": {
+   "id": 3118,
+   "en": "Drill Tunnel",
+   "jp": "ドリルトンネル",
+   "es": "Túnel Taladro"
+  },
+  "can08": {
+   "id": 3119,
+   "en": "Clock Tower",
+   "jp": "クロックタワー",
+   "es": "Torre del Reloj"
+  },
+  "dar01": {
+   "id": 3189,
+   "en": "Dark Area (Dark Horizon)",
+   "jp": "ダークエリア(暗黒の地平)",
+   "es": "Área Oscura (Horizonte Oscuro)"
+  },
+  "dar02": {
+   "id": 3190,
+   "en": "Dark Area (Sloth's Bed)",
+   "jp": "ダークエリア(怠惰の寝床)",
+   "es": "Área Oscura (Lecho de la Pereza)"
+  },
+  "dar03": {
+   "id": 3191,
+   "en": "Dark Area (Soaring Envy)",
+   "jp": "ダークエリア(嫉妬の屹立)",
+   "es": "Área Oscura (Envidia Ascendente)"
+  },
+  "dar04": {
+   "id": 3192,
+   "en": "Inside the train",
+   "jp": "電車の内部",
+   "es": "Dentro del tren"
+  },
+  "des01": {
+   "id": 3132,
+   "en": "Gravel Wasteland (Southwest)",
+   "jp": "砂礫の荒野（南西）",
+   "es": "Yermo de Grava (Suroeste)"
+  },
+  "des02": {
+   "id": 3133,
+   "en": "Gravel Wasteland (Northwest)",
+   "jp": "砂礫の荒野（北西）",
+   "es": "Yermo de Grava (Noroeste)"
+  },
+  "des03": {
+   "id": 3134,
+   "en": "Gravel Wasteland (Center)",
+   "jp": "砂礫の荒野（砂漠の中央）",
+   "es": "Yermo de Grava (Centro)"
+  },
+  "des04": {
+   "id": 3135,
+   "en": "Gravel Wasteland (Northeast)",
+   "jp": "砂礫の荒野（北東）",
+   "es": "Yermo de Grava (Noreste)"
+  },
+  "des05": {
+   "id": 3136,
+   "en": "Gravel Wasteland (Southeast)",
+   "jp": "砂礫の荒野（南東）",
+   "es": "Yermo de Grava (Sureste)"
+  },
+  "des06": {
+   "id": 3137,
+   "en": "Gravel Wasteland",
+   "jp": "砂礫の荒野",
+   "es": "Yermo de Grava"
+  },
+  "fie01": {
+   "id": 3052,
+   "en": "Railroad Plains (Coast)",
+   "jp": "鉄路の平原（海岸）",
+   "es": "Llanuras del Ferrocarril (Costa)"
+  },
+  "fie02": {
+   "id": 3053,
+   "en": "Railroad Plains (Station)",
+   "jp": "鉄路の平原（駅）",
+   "es": "Llanuras del Ferrocarril (Estación)"
+  },
+  "fie03": {
+   "id": 3054,
+   "en": "Railroad Plains (Cave)",
+   "jp": "鉄路の平原（洞窟）",
+   "es": "Llanuras del Ferrocarril (Cueva)"
+  },
+  "fie04": {
+   "id": 3055,
+   "en": "Railroad Plains (Great Plains)",
+   "jp": "鉄路の平原（大草原）",
+   "es": "Ll. Ferrocarril (Gran Llanura)"
+  },
+  "fie05": {
+   "id": 3056,
+   "en": "Railroad Plains (Outskirts)",
+   "jp": "鉄路の平原（街周辺）",
+   "es": "Llanuras del Ferrocarril (Afueras)"
+  },
+  "fie06": {
+   "id": 3057,
+   "en": "Railroad Plains",
+   "jp": "鉄路の平原",
+   "es": "Llanuras del Ferrocarril"
+  },
+  "fie07": {
+   "id": 3058,
+   "en": "Train Garage",
+   "jp": "トレインガレージ",
+   "es": "Garaje del Tren"
+  },
+  "fie08": {
+   "id": 3059,
+   "en": "Inside the train",
+   "jp": "電車の内部",
+   "es": "Dentro del tren"
+  },
+  "fie14": {
+   "id": 3055,
+   "en": "Railroad Plains (Great Plains)",
+   "jp": "鉄路の平原（大草原）",
+   "es": "Ll. Ferrocarril (Gran Llanura)"
+  },
+  "for01": {
+   "id": 3062,
+   "en": "Signpost Forest (Coast)",
+   "jp": "道標の森（海岸）",
+   "es": "Bosque de Señales (Costa)"
+  },
+  "for02": {
+   "id": 3063,
+   "en": "Signpost Forest (Northwest)",
+   "jp": "道標の森（北西）",
+   "es": "Bosque de Señales (Noroeste)"
+  },
+  "for03": {
+   "id": 3064,
+   "en": "Signpost Forest (Center)",
+   "jp": "道標の森（森の中心）",
+   "es": "Bosque de Señales (Centro)"
+  },
+  "for04": {
+   "id": 3065,
+   "en": "Signpost Forest (Swampland)",
+   "jp": "道標の森（沼地）",
+   "es": "Bosque de Señales (Pantanal)"
+  },
+  "for05": {
+   "id": 3066,
+   "en": "Signpost Forest (Road End)",
+   "jp": "道標の森（街はずれ）",
+   "es": "Bosque Señales (Fin Camino)"
+  },
+  "for06": {
+   "id": 3067,
+   "en": "Signpost Forest",
+   "jp": "道標の森",
+   "es": "Bosque de Señales"
+  },
+  "for07": {
+   "id": 3068
+  },
+  "gro01": {
+   "id": 3102,
+   "en": "Fluorescent Cave (Desert)",
+   "jp": "ケイコウ洞窟（草原）",
+   "es": "Cueva Fluorescente (Desierto)"
+  },
+  "gro02": {
+   "id": 3103,
+   "en": "Fluorescent Cave (Plains)",
+   "jp": "ケイコウ洞窟（青苔）",
+   "es": "Cueva Fluorescente (Llanuras)"
+  },
+  "gro03": {
+   "id": 3104,
+   "en": "Fluorescent Cave (Yellow Moss)",
+   "jp": "ケイコウ洞窟（黄苔）",
+   "es": "Cueva Fluorescente (Musgo Am.)"
+  },
+  "gro04": {
+   "id": 3105,
+   "en": "Fluorescent Cave (Center)",
+   "jp": "ケイコウ洞窟（中央三色）",
+   "es": "Cueva Fluorescente (Centro)"
+  },
+  "gro05": {
+   "id": 3106,
+   "en": "Fluorescent Cave (Desert)",
+   "jp": "ケイコウ洞窟（砂漠）",
+   "es": "Cueva Fluorescente (Desierto)"
+  },
+  "gro06": {
+   "id": 3107,
+   "en": "Fluorescent Cave (Pathway)",
+   "jp": "ケイコウ洞窟（奥へ続く道）",
+   "es": "Cueva Fluorescente (Pasaje)"
+  },
+  "gro41": {
+   "id": 3108,
+   "en": "Fluorescent Cave (Mansion)",
+   "jp": "ケイコウ洞窟（館）",
+   "es": "Cueva Fluorescente (Mansión)"
+  },
+  "mar01": {
+   "id": 3082,
+   "en": "Ancient Bone Swamp (Forest)",
+   "jp": "古代骨の沼（森）",
+   "es": "Pantano Huesos (Bosque)"
+  },
+  "mar02": {
+   "id": 3083,
+   "en": "Ancient Bone Swamp (Bone Nest)",
+   "jp": "古代骨の沼（骨の巣）",
+   "es": "Pantano Huesos (Nido Huesos)"
+  },
+  "mar03": {
+   "id": 3084,
+   "en": "Ancient Bone Swamp (Center)",
+   "jp": "古代骨の沼（沼の中心）",
+   "es": "Pantano Huesos (Centro)"
+  },
+  "mar04": {
+   "id": 3085,
+   "en": "Ancient Bone Swamp (Drg. Belly)",
+   "jp": "古代骨の沼（竜の胃袋）",
+   "es": "Pantano Huesos (Vientre Drg.)"
+  },
+  "mar05": {
+   "id": 3086,
+   "en": "Ancient Bone Swamp (Drg. Rib)",
+   "jp": "古代骨の沼（竜の肋骨）",
+   "es": "Pantano Huesos (Costilla Drg.)"
+  },
+  "mar06": {
+   "id": 3087,
+   "en": "Ancient Bone Swamp (Canyon)",
+   "jp": "古代骨の沼（峡谷）",
+   "es": "Pantano Huesos (Cañón)"
+  },
+  "mar07": {
+   "id": 3089,
+   "en": "Cherry's Observatory",
+   "jp": "ジュレイダケ展望台",
+   "es": "Observatorio de Cherry"
+  },
+  "mgm01": {
+   "id": 3172,
+   "en": "Mt. Infinity - Entrance",
+   "jp": "ムゲンマウンテン・入口<r2_いりぐち>",
+   "es": "Monte Infinito - Entrada"
+  },
+  "mgm02": {
+   "id": 3173,
+   "en": "Mt. Infinity - Abyss",
+   "jp": "ムゲンマウンテン・深淵<r2_しんえん>",
+   "es": "Monte Infinito - Abismo"
+  },
+  "mgm03": {
+   "id": 3176,
+   "jp": "？？？"
+  },
+  "net02": {
+   "id": 3033,
+   "en": "Colosseum (10F - Battle Area)",
+   "jp": "コロシアム（10Fバトルエリア）",
+   "es": "Coliseo (P10 - Zona de Batalla)"
+  },
+  "sea01": {
+   "id": 3072,
+   "en": "Sunken Capital (Savanna)",
+   "jp": "水没の古都（草原）",
+   "es": "Capital Sumergida (Sabana)"
+  },
+  "sea02": {
+   "id": 3073,
+   "en": "Sunken Capital (Rock Cliff)",
+   "jp": "水没の古都（岩壁）",
+   "es": "Capital Hundida (Acantilado)"
+  },
+  "sea03": {
+   "id": 3074,
+   "en": "Sunken Capital (Waves Center)",
+   "jp": "水没の古都（波間の中央）",
+   "es": "Capital Sumergida (Centro Olas)"
+  },
+  "sea04": {
+   "id": 3075,
+   "en": "Sunken Capital (Forest)",
+   "jp": "水没の古都（森）",
+   "es": "Capital Sumergida (Bosque)"
+  },
+  "sea05": {
+   "id": 3076,
+   "en": "Sunken Capital (Ocean)",
+   "jp": "水没の古都(大海)",
+   "es": "Capital Sumergida (Océano)"
+  },
+  "sea06": {
+   "id": 3077,
+   "en": "Sunken Capital",
+   "jp": "水没の古都",
+   "es": "Capital Sumergida"
+  },
+  "sea07": {
+   "id": 3078,
+   "en": "Whamons Wharf",
+   "jp": "ホエーモンズワーフ",
+   "es": "Muelle de Whamon"
+  },
+  "sno01": {
+   "id": 3122,
+   "en": "Powdery Cliff (Canyon)",
+   "jp": "パウダリークリフ（峡谷）",
+   "es": "Acantilado Polvoriento (Cañón)"
+  },
+  "sno02": {
+   "id": 3123,
+   "en": "Powdery Cliff (Freeze)",
+   "jp": "パウダリークリフ（氷結）",
+   "es": "Acantilado Polvo (Helada)"
+  },
+  "sno03": {
+   "id": 3124,
+   "en": "Powdery Cliff (Crevasse)",
+   "jp": "パウダリークリフ（クレバス）",
+   "es": "Acantilado Polvoriento (Grieta)"
+  },
+  "sno04": {
+   "id": 3125,
+   "en": "Powdery Cliff (Crystal Passage)",
+   "jp": "パウダリークリフ（結晶通路）",
+   "es": "Acant. Polvoriento (Paso Cristal)"
+  },
+  "sno05": {
+   "id": 3126,
+   "en": "Powdery Cliff",
+   "jp": "パウダリークリフ",
+   "es": "Acantilado Polvoriento"
+  },
+  "sno06": {
+   "id": 3127,
+   "en": "Powdery Cliff (Shine Valley)",
+   "jp": "パウダリークリフ（輝き谷）",
+   "es": "Acant. Polvoriento (Valle Brillo)"
+  },
+  "sno07": {
+   "id": 3128,
+   "en": "Frozen Sea Tanker",
+   "jp": "氷海沈没タンカー",
+   "es": "Petrolero del Mar Helado"
+  },
+  "tem01": {
+   "id": 3152,
+   "en": "Binary Castle (PHASE 1)",
+   "jp": "バイナリキャッスル(PHASE1)",
+   "es": "Castillo Binario (FASE 1)"
+  },
+  "tem02": {
+   "id": 3153,
+   "en": "Binary Castle (PHASE 2)",
+   "jp": "バイナリキャッスル(PHASE2)",
+   "es": "Castillo Binario (FASE 2)"
+  },
+  "tem03": {
+   "id": 3154,
+   "en": "Binary Castle (PHASE 3)",
+   "jp": "バイナリキャッスル(PHASE3)",
+   "es": "Castillo Binario (FASE 3)"
+  },
+  "tem04": {
+   "id": 3155,
+   "en": "Binary Castle (PHASE 4)",
+   "jp": "バイナリキャッスル(PHASE4)",
+   "es": "Castillo Binario (FASE 4)"
+  },
+  "tem05": {
+   "id": 3156,
+   "en": "Binary Castle",
+   "jp": "バイナリキャッスル",
+   "es": "Castillo Binario"
+  },
+  "tow01": {
+   "id": 3002,
+   "en": "File City (South Entrance)",
+   "jp": "はじまりの街（南口）",
+   "es": "Ciudad File (Entrada Sur)"
+  },
+  "tow02": {
+   "id": 3003,
+   "en": "File City (Center)",
+   "jp": "はじまりの街（中央）",
+   "es": "Ciudad File (Centro)"
+  },
+  "tow03": {
+   "id": 3004,
+   "en": "File City (East Entrance)",
+   "jp": "はじまりの街（東口）",
+   "es": "Ciudad File (Entrada Este)"
+  },
+  "tow04": {
+   "id": 3005,
+   "en": "File City (West Entrance)",
+   "jp": "はじまりの街（西口）",
+   "es": "Ciudad File (Entrada Oeste)"
+  },
+  "tow41": {
+   "id": 3006,
+   "en": "Jijimon's House",
+   "jp": "ジジモンの家",
+   "es": "Casa de Jijimon"
+  },
+  "tow42": {
+   "id": 3007,
+   "en": "Item Shop",
+   "jp": "アイテムショップ",
+   "es": "Tienda de Objetos"
+  },
+  "tow43": {
+   "id": 3008,
+   "en": "Warehouse",
+   "jp": "預かり屋",
+   "es": "Almacén"
+  },
+  "tow44": {
+   "id": 3009,
+   "en": "Restaurant",
+   "jp": "レストラン",
+   "es": "Restaurante"
+  },
+  "tow45": {
+   "id": 3010,
+   "en": "Angel Clinic",
+   "jp": "エンジェ医院",
+   "es": "Clínica Ángel"
+  },
+  "tow46": {
+   "id": 3011,
+   "en": "Training Gym",
+   "jp": "トレーニングジム",
+   "es": "Gimnasio"
+  },
+  "tow47": {
+   "id": 3013,
+   "en": "DoReMiFa Mansion (1F)",
+   "jp": "ドレミファ荘(1F)",
+   "es": "Mansión DoReMiFa (P1)"
+  },
+  "tow48": {
+   "id": 3014,
+   "en": "DoReMiFa Mansion (2F)",
+   "jp": "ドレミファ荘(2F)",
+   "es": "Mansión DoReMiFa (P2)"
+  },
+  "tow49": {
+   "id": 3015,
+   "en": "DoReMiFa Mansion (3F)",
+   "jp": "ドレミファ荘(3F)",
+   "es": "Mansión DoReMiFa (P3)"
+  },
+  "vol01": {
+   "id": 3142,
+   "en": "Bonkeno Volcano (Oven No. 2)",
+   "jp": "ボンケーノ火山（2号炉）",
+   "es": "Volcán Bonkeno (Horno N.° 2)"
+  },
+  "vol03": {
+   "id": 3144,
+   "en": "Bonkeno Volcano (Oven No. 1)",
+   "jp": "ボンケーノ火山（1号炉）",
+   "es": "Volcán Bonkeno (Horno N.° 1)"
+  },
+  "vol04": {
+   "id": 3145,
+   "en": "Bonkeno Volcano (North Cave)",
+   "jp": "ボンケーノ火山（北洞窟）",
+   "es": "Volcán Bonkeno (Cueva Norte)"
+  },
+  "vol05": {
+   "id": 3146,
+   "en": "Bonkeno Volcano (South Cave)",
+   "jp": "ボンケーノ火山（南洞窟）",
+   "es": "Volcán Bonkeno (Cueva Sur)"
+  },
+  "vol06": {
+   "id": 3147,
+   "en": "Bonkeno Volcano",
+   "jp": "ボンケーノ火山",
+   "es": "Volcán Bonkeno"
+  },
+  "vol07": {
+   "id": 3148,
+   "en": "Bonkeno Volcano (Pathway)",
+   "jp": "ボンケーノ火山（通路）",
+   "es": "Volcán Bonkeno (Sendero)"
+  },
+  "wat01": {
+   "id": 3092,
+   "en": "Sewer Maze (Forest)",
+   "jp": "地下水路迷宮（森）",
+   "es": "Laberinto de Cloacas (Bosque)"
+  },
+  "wat02": {
+   "id": 3093,
+   "en": "Sewer Maze (Central West)",
+   "jp": "地下水路迷宮（中央西）",
+   "es": "Lab. de Cloacas (Centro Oeste)"
+  },
+  "wat03": {
+   "id": 3094,
+   "en": "Sewer Maze (Swamp)",
+   "jp": "地下水路迷宮（沼）",
+   "es": "Laberinto de Cloacas (Pantano)"
+  },
+  "wat04": {
+   "id": 3095,
+   "en": "Sewer Maze (Center)",
+   "jp": "地下水路迷宮（中央）",
+   "es": "Laberinto de Cloacas (Centro)"
+  },
+  "wat05": {
+   "id": 3096,
+   "en": "Big Cauldron Hall",
+   "jp": "大鍋広間",
+   "es": "Sala del Gran Caldero"
+  },
+  "wat06": {
+   "id": 3097,
+   "en": "Sewer Maze",
+   "jp": "地下水路迷宮",
+   "es": "Laberinto de Cloacas"
+  }
+ }
+}

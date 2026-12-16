@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Project Re:Code
+GenericName=Digimon World Re:Digitize Decode PC Port
+Comment=Port nativo de recompilación estática (AOT) de Digimon World Re:Digitize Decode para Linux y Steam Deck
+Exec=env ./run.sh
+Icon=project-recode
+Terminal=false
+Categories=Game;RolePlaying;
+Keywords=Digimon;ReDigitize;Decode;3DS;Port;ReCode;
+StartupNotify=true
